@@ -1,0 +1,217 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+}
+
+header {
+    background-color: #15365a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #244f79;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover {
+    background-color: #15365a;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #15365a;
+}
+
+p {
+    line-height: 1.6;
+}
+
+#home {
+    text-align: center;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background-color: #f0f5fa;
+    border: 1px solid #d0dce8;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.course-card h3 {
+    color: #15365a;
+}
+
+.course-card:hover {
+    background-color: #dce9f5;
+}
+
+.faculty-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.faculty-card {
+    background-color: #f0f5fa;
+    border: 1px solid #d0dce8;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+.faculty-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.faculty-card h3 {
+    color: #15365a;
+}
+
+.announcement-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.announcement-list li {
+    background-color: #f0f5fa;
+    border-left: 4px solid #244f79;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 150px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#home {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)
+    ), url("images/campus.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 60px 25px;
+}
+
+#home h2 {
+    color: white;
+}
+
+footer {
+    background-color: #15365a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 900px) {
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .faculty-card {
+        flex: 1 1 40%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faculty-container {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header h2 {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+}
+
+.btn {
+    display: inline-block;
+    background-color: #244f79;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #4178b5;
+}
